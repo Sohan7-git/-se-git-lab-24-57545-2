@@ -1,0 +1,6 @@
+MS-US-02 
+View assigned motorcycle maintenance tasks (1d)
+
+As a Maintenance Staff, I want to view assigned motorcycle maintenance tasks, so that I can identify motorcycles that require inspection or repair.
+
+Acceptance criteria: The dashboard displays assigned maintenance tasks with motorcycle details, reported issues, and current task status
